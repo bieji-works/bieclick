@@ -1,0 +1,10 @@
+#popclip
+name: bieclick
+identifier: net.bieji.bieclick.popclip
+actions:
+  - title: 解释
+    icon: symbol:magnifyingglass.circle
+    serviceName: "bieclick 解释"
+  - title: 翻译
+    icon: symbol:character.book.closed
+    serviceName: "bieclick 翻译"
